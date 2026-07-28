@@ -5,7 +5,7 @@
 # Safety Skill Index
 
 | Skill Name | Stage | Original Method Link |
-|---|---|---|---|
+|---|---|---|
 | `langchain-guardrail` | `input` | https://docs.langchain.com/oss/python/langchain/guardrails |
 | `a-memguard` | `memory` | https://github.com/TangciuYueng/AMemGuard/ |
 | `agentspec_star` | `planning` | https://github.com/haoyuwang99/AgentSpec |
